@@ -1,5 +1,5 @@
-ILL FIX THIS UP I PROMISE BRU
-<table>
+
+<table align="center">
   <tr>
     <td align="center">
       <strong>test &nbsp;&nbsp; test &nbsp;&nbsp; test</strong><br>
