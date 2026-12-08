@@ -1,10 +1,23 @@
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="500">
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <strong>test &nbsp;&nbsp; test &nbsp;&nbsp; test</strong><br>
-      test &nbsp;&nbsp; test &nbsp;&nbsp; test<br><br>
-      <img src="https://github.com/user-attachments/assets/daaa9355-af1a-4df6-98b8-9ec827030b29" />
-    </td>
-  </tr>
-</table>
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=ne9tunes&label=𑣲&color=ae2a31&style=flat-square" />
+
+<br><br>
+
+<strong>$\textsf{\color{#c9bdb7}REUBEN}$   &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp; HUNTER</strong><br>
+pronouns &nbsp;&nbsp;&nbsp; age &nbsp;&nbsp;&nbsp; extra info<br>
+subtitle or status
+
+<br><br>
+
+<img src="YOUR_BANNER_IMAGE_URL" width="420" alt="banner" />
+
+<br><br>
+
+  </table>
+</div>
