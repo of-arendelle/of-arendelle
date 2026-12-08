@@ -9,7 +9,7 @@
 
 <br><br>
 
-<strong>$\textsf{\color{#c9bdb7}REUBEN}$   &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp; HUNTER</strong><br>
+<strong>$\textrm{\color{#c9bdb7}REUBEN}$   &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp; HUNTER</strong><br>
 pronouns &nbsp;&nbsp;&nbsp; age &nbsp;&nbsp;&nbsp; extra info<br>
 subtitle or status
 
