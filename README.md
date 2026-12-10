@@ -14,6 +14,7 @@ $\textrm{\color{#ae2a31}anna\color{#918384} (frozen)\color{#c9c4c1} yumeshipper 
 <img src="https://github.com/user-attachments/assets/4c9df5fd-0316-4457-86d6-cd833c60444b" width="249" height="104" />
 
 <br><br>
-
+<hr>
+<img align="center" src="https://github.com/user-attachments/assets/92927df2-6e28-4860-b164-7a86f2ae4670">
   </table>
 </div>
